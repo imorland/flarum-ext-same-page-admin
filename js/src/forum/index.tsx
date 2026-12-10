@@ -11,7 +11,7 @@ app.initializers.add('ianm/same-page-admin', () => {
     if (items.has('administration')) {
       items.setContent(
         'administration',
-        <LinkButton icon="fas fa-wrench" href={app.forum.attribute('adminUrl')} external={true}>
+        <LinkButton icon="fas fa-wrench" href={app.forum.attribute<string>('adminUrl')} external={true}>
           {app.translator.trans('core.forum.header.admin_button')}
         </LinkButton>
       );
